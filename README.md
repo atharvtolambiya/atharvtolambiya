@@ -166,11 +166,9 @@ Reliable ML · MLOps · Automation
 
 ### 🤝 Connect
 
-<a href="https://www.linkedin.com/in/YOUR-LINKEDIN/"><img src="https://skillicons.dev/icons?i=linkedin&theme=dark" height="48" /></a>
-<a href="mailto:YOUR-EMAIL@gmail.com"><img src="https://skillicons.dev/icons?i=gmail&theme=dark" height="48" /></a>
+<a href="https://www.linkedin.com/in/atharv-tolambiya-a74a07452/"><img src="https://skillicons.dev/icons?i=linkedin&theme=dark" height="48" /></a>
+<a href="mailto:tolambiyaatharv@gmail.com"><img src="https://skillicons.dev/icons?i=gmail&theme=dark" height="48" /></a>
 <a href="https://github.com/atharvtolambiya"><img src="https://skillicons.dev/icons?i=github&theme=dark" height="48" /></a>
-<a href="https://instagram.com/YOUR-INSTAGRAM"><img src="https://skillicons.dev/icons?i=instagram&theme=dark" height="48" /></a>
-
 </td>
 </tr>
 </table>

@@ -1,16 +1,44 @@
-## Hi there 👋
+# Hi, I'm Atharv Tolambiya 👋
 
-<!--
-**atharvtolambiya/atharvtolambiya** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### AI/ML Engineer · GenAI Developer · Python
 
-Here are some ideas to get you started:
+Building practical AI systems with machine learning, LLMs, RAG, and agentic workflows.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## About
+
+- I enjoy building end-to-end AI/ML applications and turning ideas into working systems.
+- Currently exploring **Agentic AI, LLM applications, RAG, and reliable ML systems**.
+- Interested in **AI/ML Engineering, GenAI, applied machine learning, and MLOps**.
+- Based in Pune, India.
+
+## Featured Projects
+
+| Project | Description |
+|---|---|
+| [PRISM](https://github.com/atharvtolambiya/PRISM) | ML model reliability and failure diagnosis engine. |
+| [DataOps Auto-Healer](https://github.com/atharvtolambiya/Dataops-Auto-healer) | LLM-powered data pipeline failure diagnosis and repair. |
+| [SPPU-RAG](https://github.com/atharvtolambiya/SPPU-RAG) | RAG-based academic knowledge assistant. |
+
+## Tech Stack
+
+**Languages:** Python · C++ · SQL
+
+**AI / Data:** Scikit-learn · Pandas · NumPy · Sentence Transformers
+
+**GenAI:** LLMs · RAG · LangChain · LangGraph · ChromaDB · Groq
+
+**Backend:** FastAPI · REST APIs · PostgreSQL
+
+**Tools:** Git · GitHub · VS Code
+
+## GitHub Statistics
+
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=atharvtolambiya&show_icons=true&hide_border=true&theme=transparent)
+
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=atharvtolambiya&layout=compact&hide_border=true&theme=transparent)
+
+![GitHub Streak](https://streak-stats.demolab.com?user=atharvtolambiya&hide_border=true&theme=transparent)
+
+---
+
+*Build with curiosity. Validate with evidence. Improve continuously.*
